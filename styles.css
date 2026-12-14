@@ -267,14 +267,6 @@ body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-seri
 }
 
 /* Project-specific thumbnail identities */
-.project-thumb[class*="project-thumb--"] {
-  --thumb-bg: var(--project-thumb-bg);
-  --thumb-surface: var(--project-thumb-panel);
-  --thumb-grid: var(--project-thumb-line);
-  --thumb-label: var(--project-thumb-text);
-  --thumb-soft: var(--project-thumb-text-soft);
-}
-
 .project-thumb--p1 {
   --thumb-bg: #0b1329;
   --thumb-surface: #101d3d;
@@ -314,7 +306,7 @@ body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-seri
   --thumb-label: #2f2452;
   --thumb-soft: rgba(47, 36, 82, 0.62);
   --p4-violet: #7c3aed;
-  --p4-indigo: #4f46e5;
+  --p4-indigo: #6366f1;
   --p4-coral: #fb7185;
 }
 
@@ -327,6 +319,7 @@ body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-seri
   --p5-orange: #c96a2d;
   --p5-cream: #fef3da;
   --p5-turquoise: #2ea6a2;
+  --p5-amber: #f59e0b;
 }
 
 .project-thumb--p6 {
@@ -396,12 +389,23 @@ body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-seri
   --project-muted-bg: rgba(2, 132, 199, 0.08);
 }
 
-.project-theme--p1 { --project-accent: #b8912f; --project-accent-soft: #d4af37; --project-accent-2: #b05559; --project-muted-bg: rgba(184, 145, 47, 0.12); }
+.project-theme--p1 { --project-accent: #d4af37; --project-accent-soft: #b8c2cc; --project-accent-2: #b05559; --project-muted-bg: rgba(212, 175, 55, 0.12); --background: #0b1329; --surface: #101d3d; --border: rgba(203, 213, 225, 0.24); --text: #dbe4f0; --muted: #b8c2cc; }
+.dark .project-theme--p1 { --background: #080f20; --surface: #0f1b38; --border: rgba(148, 163, 184, 0.22); --text: #d7e2ee; --muted: #b8c2cc; }
 .project-theme--p2 { --project-accent: #0f766e; --project-accent-soft: #14b8a6; --project-accent-2: #115e59; --project-muted-bg: rgba(20, 184, 166, 0.1); }
 .project-theme--p3 { --project-accent: #2f6b3e; --project-accent-soft: #8ebd4a; --project-accent-2: #3f7f4a; --project-muted-bg: rgba(79, 127, 74, 0.12); }
 .project-theme--p4 { --project-accent: #7c3aed; --project-accent-soft: #6366f1; --project-accent-2: #fb7185; --project-muted-bg: rgba(124, 58, 237, 0.1); }
 .project-theme--p5 { --project-accent: #c96a2d; --project-accent-soft: #2ea6a2; --project-accent-2: #f59e0b; --project-muted-bg: rgba(201, 106, 45, 0.11); }
 .project-theme--p6 { --project-accent: #0f766e; --project-accent-soft: #d9901a; --project-accent-2: #475569; --project-muted-bg: rgba(15, 118, 110, 0.12); }
+
+.dark .project-theme-toggle {
+  border-color: var(--project-accent);
+  color: var(--project-accent);
+}
+
+.dark .project-theme-toggle:hover {
+  border-color: var(--project-accent-soft);
+  color: var(--project-accent-soft);
+}
 
 .project-detail-header {
   margin-bottom: 1rem;
